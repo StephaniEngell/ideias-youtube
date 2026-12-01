@@ -1,0 +1,15 @@
+{
+  "name": "ideias-youtube",
+  "version": "0.1.0",
+  "description": "Claude Code skill that finds video ideas from the best-performing YouTube videos in a niche.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node scripts/collect.mjs --check",
+    "collect": "node scripts/collect.mjs"
+  },
+  "license": "UNLICENSED"
+}
